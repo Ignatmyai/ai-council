@@ -1,0 +1,1062 @@
+{
+  "version": 1,
+  "note": "Recorded by tests/demo/record-demo.spec.ts from the local OpenRouter stub; stub texts translated by tests/demo/stub-ru.ts. Not a real model run.",
+  "question": "Небольшая команда из 8 человек ведёт заказы в общих таблицах. Переходить на CRM уже в этом квартале или подождать до следующего? Бюджет ограничен, отдельного администратора нет.",
+  "exchanges": [
+    {
+      "method": "POST",
+      "path": "/api/briefs/prepare",
+      "status": 200,
+      "body": {
+        "briefId": "acd88f1f-1ffa-4723-a554-e1c2b5711b9a",
+        "status": "brief_ready",
+        "sourceText": "Небольшая команда из 8 человек ведёт заказы в общих таблицах. Переходить на CRM уже в этом квартале или подождать до следующего? Бюджет ограничен, отдельного администратора нет.",
+        "brief": {
+          "decision": "Переходить ли на CRM в этом квартале или подождать до следующего",
+          "context": [
+            "Команда из 8 человек ведёт заказы в общих таблицах; отдельного администратора нет."
+          ],
+          "objectives": [
+            "Принять понятное и обратимое решение."
+          ],
+          "constraints": [
+            "Ограниченный бюджет и небольшая команда."
+          ],
+          "successCriteria": [
+            "Решение принято, первый шаг сделан в течение двух недель."
+          ],
+          "knownFacts": [
+            "Ситуация описана своими словами, без цифр по заказам."
+          ],
+          "assumptions": [
+            "Таблицы продолжают работать, пока готовится переход."
+          ],
+          "unknowns": [
+            "Точная стоимость CRM для команды из 8 человек."
+          ],
+          "domains": [
+            "architecture",
+            "business"
+          ],
+          "riskLevel": "medium",
+          "clarifyingQuestions": []
+        },
+        "preparedBy": [
+          {
+            "roleId": "chief_architect",
+            "roleName": "Chief Architect",
+            "model": "anthropic/claude-opus-5"
+          },
+          {
+            "roleId": "chief_critic",
+            "roleName": "Chief Critic",
+            "model": "openai/gpt-5.6-sol-pro"
+          },
+          {
+            "roleId": "independent_researcher",
+            "roleName": "Independent Researcher",
+            "model": "moonshotai/kimi-k3"
+          },
+          {
+            "roleId": "chief_product",
+            "roleName": "Chief Product and Business",
+            "model": "google/gemini-3.1-pro-preview"
+          },
+          {
+            "roleId": "chief_security",
+            "roleName": "Chief Security and Risk",
+            "model": "z-ai/glm-5.2"
+          }
+        ],
+        "telemetry": {
+          "durationMs": 67,
+          "providerCostUsd": 0.005122,
+          "totalTokens": 2167,
+          "cacheHit": false
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/council/estimate",
+      "status": 200,
+      "body": {
+        "source": "default",
+        "runs": 0,
+        "durationMs": 240000,
+        "costUsd": 0.36
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/cases/from-brief",
+      "status": 201,
+      "body": {
+        "case": {
+          "id": "dba6ee1c-521b-4e60-b5fc-97fb6bb597d8",
+          "title": "Переходить ли на CRM в этом квартале или подождать до следующего",
+          "summary": "Небольшая команда из 8 человек ведёт заказы в общих таблицах. Переходить на CRM уже в этом квартале или подождать до следующего? Бюджет ограничен, отдельного администратора нет.",
+          "starred": false,
+          "status": "running",
+          "tags": [
+            "architecture",
+            "business"
+          ],
+          "createdAt": "2026-12-09T09:43:51.438Z",
+          "updatedAt": "2026-12-09T09:43:51.438Z",
+          "archivedAt": null,
+          "briefVersions": [
+            {
+              "id": "91ff96d7-f437-4f67-bce3-dc9a7668c72f",
+              "version": 1,
+              "sourceText": "Небольшая команда из 8 человек ведёт заказы в общих таблицах. Переходить на CRM уже в этом квартале или подождать до следующего? Бюджет ограничен, отдельного администратора нет.",
+              "preparedBrief": "ИСХОДНЫЙ ЗАПРОС ПОЛЬЗОВАТЕЛЯ\n\nНебольшая команда из 8 человек ведёт заказы в общих таблицах. Переходить на CRM уже в этом квартале или подождать до следующего? Бюджет ограничен, отдельного администратора нет.\n\nПОДГОТОВЛЕННЫЙ COUNCIL BRIEF\n\nРешение, которое требуется принять: Переходить ли на CRM в этом квартале или подождать до следующего\n\nКонтекст:\n- Команда из 8 человек ведёт заказы в общих таблицах; отдельного администратора нет.\n\nЦели:\n- Принять понятное и обратимое решение.\n\nОграничения:\n- Ограниченный бюджет и небольшая команда.\n\nКритерии успеха:\n- Решение принято, первый шаг сделан в течение двух недель.\n\nПодтверждённые факты:\n- Ситуация описана своими словами, без цифр по заказам.\n\nПредположения:\n- Таблицы продолжают работать, пока готовится переход.\n\nНеизвестные факторы:\n- Точная стоимость CRM для команды из 8 человек.\n\nОбласти анализа:\n- architecture\n- business\n\nУровень риска: medium\n\nТРЕБОВАНИЯ К АНАЛИЗУ\n- Не смешивать подтверждённые факты и предположения.\n- Явно указывать, где требуется дополнительная проверка.\n- Учитывать бюджет, ограничения, риски и критерии успеха.\n- Дать практическую рекомендацию и следующие действия.",
+              "domains": [
+                "architecture",
+                "business"
+              ],
+              "riskLevel": "medium",
+              "createdAt": "2026-12-09T09:43:51.438Z"
+            }
+          ],
+          "runs": []
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/council",
+      "status": 200,
+      "body": {
+        "sessionId": "council-40fcd0df9fb915150bbc4b8bcf5b49b3",
+        "status": "round_one_completed",
+        "councilType": "architecture",
+        "providerCostUsd": 0.010273000000000001,
+        "duplicateHit": false,
+        "incrementalCostUsd": 0.010273000000000001,
+        "roundOne": {
+          "councilId": "council-40fcd0df9fb915150bbc4b8bcf5b49b3",
+          "status": "round_one_completed",
+          "round": 1,
+          "councilType": "architecture",
+          "challenge": "ИСХОДНЫЙ ЗАПРОС ПОЛЬЗОВАТЕЛЯ\n\nНебольшая команда из 8 человек ведёт заказы в общих таблицах. Переходить на CRM уже в этом квартале или подождать до следующего? Бюджет ограничен, отдельного администратора нет.\n\nПОДГОТОВЛЕННЫЙ COUNCIL BRIEF\n\nРешение, которое требуется принять: Переходить ли на CRM в этом квартале или подождать до следующего\n\nКонтекст:\n- Команда из 8 человек ведёт заказы в общих таблицах; отдельного администратора нет.\n\nЦели:\n- Принять понятное и обратимое решение.\n\nОграничения:\n- Ограниченный бюджет и небольшая команда.\n\nКритерии успеха:\n- Решение принято, первый шаг сделан в течение двух недель.\n\nПодтверждённые факты:\n- Ситуация описана своими словами, без цифр по заказам.\n\nПредположения:\n- Таблицы продолжают работать, пока готовится переход.\n\nНеизвестные факторы:\n- Точная стоимость CRM для команды из 8 человек.\n\nОбласти анализа:\n- architecture\n- business\n\nУровень риска: medium\n\nТРЕБОВАНИЯ К АНАЛИЗУ\n- Не смешивать подтверждённые факты и предположения.\n- Явно указывать, где требуется дополнительная проверка.\n- Учитывать бюджет, ограничения, риски и критерии успеха.\n- Дать практическую рекомендацию и следующие действия.",
+          "startedAt": "2026-12-09T09:43:51.452Z",
+          "completedAt": "2026-12-09T09:43:51.499Z",
+          "durationMs": 47,
+          "roles": [
+            {
+              "role": {
+                "id": "chief_architect",
+                "name": "Chief Architect",
+                "requestedModel": "anthropic/claude-opus-5",
+                "usedModel": "anthropic/claude-opus-5"
+              },
+              "decision": {
+                "summary": "Архитектор: независимый взгляд на переход с таблиц на CRM.",
+                "recommendation": "Архитектор: переходить поэтапно, с разбором итогов после первого шага.",
+                "reasoning": [
+                  "Поэтапный переход оставляет решение обратимым.",
+                  "Первый шаг даёт настоящие данные вместо догадок."
+                ],
+                "assumptions": [
+                  "Команда может выделить несколько дней на пилот."
+                ],
+                "alternatives": [
+                  {
+                    "option": "Перевести всё сразу",
+                    "rejectedBecause": "Слишком рискованно без данных."
+                  }
+                ],
+                "evidence": [
+                  {
+                    "claim": "Пилот снижает объём переделок",
+                    "support": "Обычная практика внедрения",
+                    "status": "assumption"
+                  }
+                ],
+                "risks": [
+                  {
+                    "risk": "Пилот слишком мал, чтобы судить по нему",
+                    "severity": "medium",
+                    "mitigation": "Заранее договориться о мерах успеха."
+                  }
+                ],
+                "confidence": {
+                  "value": 0.72,
+                  "rationale": "Разумно, но ключевые цифры неизвестны."
+                },
+                "dissent": [
+                  "Кто-то скажет, что пилот только откладывает решение."
+                ],
+                "nextActions": [
+                  "Записать меры успеха.",
+                  "Провести пилот на одну неделю."
+                ]
+              },
+              "telemetry": {
+                "requestId": "msg-stub-c62f8c3c-8b4c-4b0b-95f4-d3a97a6877ab",
+                "provider": "Stub",
+                "privacyMode": "zdr",
+                "requestedModel": "anthropic/claude-opus-5",
+                "usedModel": "anthropic/claude-opus-5",
+                "latencyMs": 4,
+                "promptTokens": 907,
+                "completionTokens": 291,
+                "totalTokens": 1198,
+                "reasoningTokens": 0,
+                "cachedTokens": 0,
+                "costUsd": 0.002071,
+                "finishReason": "tool_use"
+              }
+            },
+            {
+              "role": {
+                "id": "chief_critic",
+                "name": "Chief Critic",
+                "requestedModel": "openai/gpt-5.6-sol-pro",
+                "usedModel": "openai/gpt-5.6-sol-pro"
+              },
+              "decision": {
+                "summary": "Критик: независимый взгляд на переход с таблиц на CRM.",
+                "recommendation": "Критик: переходить поэтапно, с разбором итогов после первого шага.",
+                "reasoning": [
+                  "Поэтапный переход оставляет решение обратимым.",
+                  "Первый шаг даёт настоящие данные вместо догадок."
+                ],
+                "assumptions": [
+                  "Команда может выделить несколько дней на пилот."
+                ],
+                "alternatives": [
+                  {
+                    "option": "Перевести всё сразу",
+                    "rejectedBecause": "Слишком рискованно без данных."
+                  }
+                ],
+                "evidence": [
+                  {
+                    "claim": "Пилот снижает объём переделок",
+                    "support": "Обычная практика внедрения",
+                    "status": "assumption"
+                  }
+                ],
+                "risks": [
+                  {
+                    "risk": "Пилот слишком мал, чтобы судить по нему",
+                    "severity": "medium",
+                    "mitigation": "Заранее договориться о мерах успеха."
+                  }
+                ],
+                "confidence": {
+                  "value": 0.72,
+                  "rationale": "Разумно, но ключевые цифры неизвестны."
+                },
+                "dissent": [
+                  "Кто-то скажет, что пилот только откладывает решение."
+                ],
+                "nextActions": [
+                  "Записать меры успеха.",
+                  "Провести пилот на одну неделю."
+                ]
+              },
+              "telemetry": {
+                "requestId": "gen-stub-34bc28f3-6bd5-4b57-ae8e-675719deb582",
+                "provider": "Stub",
+                "privacyMode": "no_collection_alpha",
+                "requestedModel": "openai/gpt-5.6-sol-pro",
+                "usedModel": "openai/gpt-5.6-sol-pro",
+                "latencyMs": 2,
+                "promptTokens": 866,
+                "completionTokens": 290,
+                "totalTokens": 1156,
+                "reasoningTokens": 0,
+                "cachedTokens": 0,
+                "costUsd": 0.002026,
+                "finishReason": "stop"
+              }
+            },
+            {
+              "role": {
+                "id": "independent_researcher",
+                "name": "Independent Researcher",
+                "requestedModel": "moonshotai/kimi-k3",
+                "usedModel": "moonshotai/kimi-k3"
+              },
+              "decision": {
+                "summary": "Исследователь: независимый взгляд на переход с таблиц на CRM.",
+                "recommendation": "Исследователь: переходить поэтапно, с разбором итогов после первого шага.",
+                "reasoning": [
+                  "Поэтапный переход оставляет решение обратимым.",
+                  "Первый шаг даёт настоящие данные вместо догадок."
+                ],
+                "assumptions": [
+                  "Команда может выделить несколько дней на пилот."
+                ],
+                "alternatives": [
+                  {
+                    "option": "Перевести всё сразу",
+                    "rejectedBecause": "Слишком рискованно без данных."
+                  }
+                ],
+                "evidence": [
+                  {
+                    "claim": "Пилот снижает объём переделок",
+                    "support": "Обычная практика внедрения",
+                    "status": "assumption"
+                  }
+                ],
+                "risks": [
+                  {
+                    "risk": "Пилот слишком мал, чтобы судить по нему",
+                    "severity": "medium",
+                    "mitigation": "Заранее договориться о мерах успеха."
+                  }
+                ],
+                "confidence": {
+                  "value": 0.72,
+                  "rationale": "Разумно, но ключевые цифры неизвестны."
+                },
+                "dissent": [
+                  "Кто-то скажет, что пилот только откладывает решение."
+                ],
+                "nextActions": [
+                  "Записать меры успеха.",
+                  "Провести пилот на одну неделю."
+                ]
+              },
+              "telemetry": {
+                "requestId": "gen-stub-9d31ac92-906f-4b16-9a9f-be965db742fd",
+                "provider": "Stub",
+                "privacyMode": "zdr",
+                "requestedModel": "moonshotai/kimi-k3",
+                "usedModel": "moonshotai/kimi-k3",
+                "latencyMs": 2,
+                "promptTokens": 876,
+                "completionTokens": 295,
+                "totalTokens": 1171,
+                "reasoningTokens": 0,
+                "cachedTokens": 0,
+                "costUsd": 0.002056,
+                "finishReason": "stop"
+              }
+            },
+            {
+              "role": {
+                "id": "chief_product",
+                "name": "Chief Product and Business",
+                "requestedModel": "google/gemini-3.1-pro-preview",
+                "usedModel": "google/gemini-3.1-pro-preview"
+              },
+              "decision": {
+                "summary": "Продукт и бизнес: независимый взгляд на переход с таблиц на CRM.",
+                "recommendation": "Продукт и бизнес: переходить поэтапно, с разбором итогов после первого шага.",
+                "reasoning": [
+                  "Поэтапный переход оставляет решение обратимым.",
+                  "Первый шаг даёт настоящие данные вместо догадок."
+                ],
+                "assumptions": [
+                  "Команда может выделить несколько дней на пилот."
+                ],
+                "alternatives": [
+                  {
+                    "option": "Перевести всё сразу",
+                    "rejectedBecause": "Слишком рискованно без данных."
+                  }
+                ],
+                "evidence": [
+                  {
+                    "claim": "Пилот снижает объём переделок",
+                    "support": "Обычная практика внедрения",
+                    "status": "assumption"
+                  }
+                ],
+                "risks": [
+                  {
+                    "risk": "Пилот слишком мал, чтобы судить по нему",
+                    "severity": "medium",
+                    "mitigation": "Заранее договориться о мерах успеха."
+                  }
+                ],
+                "confidence": {
+                  "value": 0.72,
+                  "rationale": "Разумно, но ключевые цифры неизвестны."
+                },
+                "dissent": [
+                  "Кто-то скажет, что пилот только откладывает решение."
+                ],
+                "nextActions": [
+                  "Записать меры успеха.",
+                  "Провести пилот на одну неделю."
+                ]
+              },
+              "telemetry": {
+                "requestId": "gen-stub-064d8f2c-05a7-4cd6-8af8-025f3e994f7c",
+                "provider": "Stub",
+                "privacyMode": "zdr",
+                "requestedModel": "google/gemini-3.1-pro-preview",
+                "usedModel": "google/gemini-3.1-pro-preview",
+                "latencyMs": 2,
+                "promptTokens": 875,
+                "completionTokens": 297,
+                "totalTokens": 1172,
+                "reasoningTokens": 0,
+                "cachedTokens": 0,
+                "costUsd": 0.002063,
+                "finishReason": "stop"
+              }
+            },
+            {
+              "role": {
+                "id": "chief_security",
+                "name": "Chief Security and Risk",
+                "requestedModel": "z-ai/glm-5.2",
+                "usedModel": "z-ai/glm-5.2"
+              },
+              "decision": {
+                "summary": "Безопасность и риски: независимый взгляд на переход с таблиц на CRM.",
+                "recommendation": "Безопасность и риски: переходить поэтапно, с разбором итогов после первого шага.",
+                "reasoning": [
+                  "Поэтапный переход оставляет решение обратимым.",
+                  "Первый шаг даёт настоящие данные вместо догадок."
+                ],
+                "assumptions": [
+                  "Команда может выделить несколько дней на пилот."
+                ],
+                "alternatives": [
+                  {
+                    "option": "Перевести всё сразу",
+                    "rejectedBecause": "Слишком рискованно без данных."
+                  }
+                ],
+                "evidence": [
+                  {
+                    "claim": "Пилот снижает объём переделок",
+                    "support": "Обычная практика внедрения",
+                    "status": "assumption"
+                  }
+                ],
+                "risks": [
+                  {
+                    "risk": "Пилот слишком мал, чтобы судить по нему",
+                    "severity": "medium",
+                    "mitigation": "Заранее договориться о мерах успеха."
+                  }
+                ],
+                "confidence": {
+                  "value": 0.72,
+                  "rationale": "Разумно, но ключевые цифры неизвестны."
+                },
+                "dissent": [
+                  "Кто-то скажет, что пилот только откладывает решение."
+                ],
+                "nextActions": [
+                  "Записать меры успеха.",
+                  "Провести пилот на одну неделю."
+                ]
+              },
+              "telemetry": {
+                "requestId": "gen-stub-7ecb024b-6f5b-4b60-9137-6733bc43cfce",
+                "provider": "Stub",
+                "privacyMode": "zdr",
+                "requestedModel": "z-ai/glm-5.2",
+                "usedModel": "z-ai/glm-5.2",
+                "latencyMs": 3,
+                "promptTokens": 877,
+                "completionTokens": 295,
+                "totalTokens": 1172,
+                "reasoningTokens": 0,
+                "cachedTokens": 0,
+                "costUsd": 0.002057,
+                "finishReason": "stop"
+              }
+            }
+          ],
+          "totals": {
+            "rolesRequested": 5,
+            "rolesCompleted": 5,
+            "promptTokens": 4401,
+            "completionTokens": 1468,
+            "totalTokens": 5869,
+            "reasoningTokens": 0,
+            "cachedTokens": 0,
+            "costUsd": 0.010273000000000001
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/council/compare",
+      "status": 200,
+      "body": {
+        "status": "comparison_completed",
+        "councilId": "council-40fcd0df9fb915150bbc4b8bcf5b49b3",
+        "duplicateHit": false,
+        "incrementalCostUsd": 0.00303,
+        "comparison": {
+          "summary": "Эксперты в основном согласны на поэтапный переход; спорят о сроках.",
+          "overallAgreement": 0.7,
+          "agreedPoints": [
+            {
+              "topic": "Обратимость",
+              "conclusion": "Первый шаг должен быть обратимым.",
+              "supportingRoleIds": [
+                "chief_architect",
+                "chief_critic",
+                "independent_researcher",
+                "chief_product",
+                "chief_security"
+              ],
+              "strength": "strong"
+            }
+          ],
+          "disagreements": [
+            {
+              "topic": "Сроки",
+              "criticality": "important",
+              "positions": [
+                {
+                  "roleId": "chief_architect",
+                  "roleName": "Chief Architect",
+                  "position": "Начать с небольшого пилота."
+                },
+                {
+                  "roleId": "chief_critic",
+                  "roleName": "Chief Critic",
+                  "position": "Решать сейчас, пилот только оттягивает."
+                }
+              ],
+              "whyItMatters": "От сроков зависят затраты и риск.",
+              "roundTwoQuestion": "Стоит ли недельный пилот такой задержки?"
+            }
+          ],
+          "sharedRisks": [
+            {
+              "risk": "Неясные меры успеха",
+              "severity": "medium",
+              "supportingRoleIds": [
+                "chief_architect",
+                "chief_critic",
+                "independent_researcher",
+                "chief_product",
+                "chief_security"
+              ],
+              "mitigationDirection": "Договориться о мерах успеха до пилота."
+            }
+          ],
+          "unresolvedQuestions": [
+            "Какой точно бюджет есть на переход?"
+          ],
+          "roundTwoRequired": true,
+          "telemetry": {
+            "requestedModel": "google/gemini-3.1-pro-preview",
+            "usedModel": "google/gemini-3.1-pro-preview",
+            "provider": "Stub",
+            "latencyMs": 18,
+            "promptTokens": 1922,
+            "completionTokens": 277,
+            "totalTokens": 2199,
+            "costUsd": 0.00303,
+            "privacyMode": "zdr"
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/council/round-two",
+      "status": 200,
+      "body": {
+        "status": "round_two_completed",
+        "councilId": "council-40fcd0df9fb915150bbc4b8bcf5b49b3",
+        "duplicateHit": false,
+        "incrementalCostUsd": 0.00776,
+        "roundTwo": {
+          "councilId": "council-40fcd0df9fb915150bbc4b8bcf5b49b3",
+          "status": "round_two_completed",
+          "round": 2,
+          "councilType": "architecture",
+          "startedAt": "2026-12-09T09:43:51.543Z",
+          "completedAt": "2026-12-09T09:43:51.611Z",
+          "durationMs": 68,
+          "roles": [
+            {
+              "role": {
+                "id": "chief_architect",
+                "name": "Chief Architect",
+                "requestedModel": "anthropic/claude-opus-5",
+                "usedModel": "anthropic/claude-opus-5"
+              },
+              "decision": {
+                "stance": "partially_revise",
+                "answer": "Архитектор: согласен на короткий пилот с жёстким сроком.",
+                "responsesToOthers": [
+                  "Опасение о задержке справедливо; жёсткий срок его снимает."
+                ],
+                "resolvedPoints": [
+                  "Сроки: пилот на неделю с жёсткой остановкой."
+                ],
+                "remainingDisagreements": [
+                  "Размер бюджета пока не решён."
+                ],
+                "proposedResolution": "Провести недельный пилот, затем решать по измеренным данным.",
+                "confidence": 0.75
+              },
+              "telemetry": {
+                "requestId": "msg-stub-3955065c-012f-4fbf-a1d2-3ff00a8913cc",
+                "provider": "Stub",
+                "privacyMode": "zdr",
+                "requestedModel": "anthropic/claude-opus-5",
+                "usedModel": "anthropic/claude-opus-5",
+                "latencyMs": 3,
+                "promptTokens": 1120,
+                "completionTokens": 109,
+                "totalTokens": 1229,
+                "reasoningTokens": 0,
+                "cachedTokens": 0,
+                "costUsd": 0.001556,
+                "finishReason": "tool_use"
+              }
+            },
+            {
+              "role": {
+                "id": "chief_critic",
+                "name": "Chief Critic",
+                "requestedModel": "openai/gpt-5.6-sol-pro",
+                "usedModel": "openai/gpt-5.6-sol-pro"
+              },
+              "decision": {
+                "stance": "partially_revise",
+                "answer": "Критик: согласен на короткий пилот с жёстким сроком.",
+                "responsesToOthers": [
+                  "Опасение о задержке справедливо; жёсткий срок его снимает."
+                ],
+                "resolvedPoints": [
+                  "Сроки: пилот на неделю с жёсткой остановкой."
+                ],
+                "remainingDisagreements": [
+                  "Размер бюджета пока не решён."
+                ],
+                "proposedResolution": "Провести недельный пилот, затем решать по измеренным данным.",
+                "confidence": 0.75
+              },
+              "telemetry": {
+                "requestId": "gen-stub-0e97bd67-5b71-429c-813f-fb1a300fd5eb",
+                "provider": "Stub",
+                "privacyMode": "no_collection_alpha",
+                "requestedModel": "openai/gpt-5.6-sol-pro",
+                "usedModel": "openai/gpt-5.6-sol-pro",
+                "latencyMs": 3,
+                "promptTokens": 1098,
+                "completionTokens": 108,
+                "totalTokens": 1206,
+                "reasoningTokens": 0,
+                "cachedTokens": 0,
+                "costUsd": 0.00153,
+                "finishReason": "stop"
+              }
+            },
+            {
+              "role": {
+                "id": "independent_researcher",
+                "name": "Independent Researcher",
+                "requestedModel": "moonshotai/kimi-k3",
+                "usedModel": "moonshotai/kimi-k3"
+              },
+              "decision": {
+                "stance": "partially_revise",
+                "answer": "Исследователь: согласен на короткий пилот с жёстким сроком.",
+                "responsesToOthers": [
+                  "Опасение о задержке справедливо; жёсткий срок его снимает."
+                ],
+                "resolvedPoints": [
+                  "Сроки: пилот на неделю с жёсткой остановкой."
+                ],
+                "remainingDisagreements": [
+                  "Размер бюджета пока не решён."
+                ],
+                "proposedResolution": "Провести недельный пилот, затем решать по измеренным данным.",
+                "confidence": 0.75
+              },
+              "telemetry": {
+                "requestId": "gen-stub-cfc5ec6f-9bdb-47cb-a7b1-0eff737917d6",
+                "provider": "Stub",
+                "privacyMode": "zdr",
+                "requestedModel": "moonshotai/kimi-k3",
+                "usedModel": "moonshotai/kimi-k3",
+                "latencyMs": 5,
+                "promptTokens": 1120,
+                "completionTokens": 111,
+                "totalTokens": 1231,
+                "reasoningTokens": 0,
+                "cachedTokens": 0,
+                "costUsd": 0.001564,
+                "finishReason": "stop"
+              }
+            },
+            {
+              "role": {
+                "id": "chief_product",
+                "name": "Chief Product and Business",
+                "requestedModel": "google/gemini-3.1-pro-preview",
+                "usedModel": "google/gemini-3.1-pro-preview"
+              },
+              "decision": {
+                "stance": "partially_revise",
+                "answer": "Продукт и бизнес: согласен на короткий пилот с жёстким сроком.",
+                "responsesToOthers": [
+                  "Опасение о задержке справедливо; жёсткий срок его снимает."
+                ],
+                "resolvedPoints": [
+                  "Сроки: пилот на неделю с жёсткой остановкой."
+                ],
+                "remainingDisagreements": [
+                  "Размер бюджета пока не решён."
+                ],
+                "proposedResolution": "Провести недельный пилот, затем решать по измеренным данным.",
+                "confidence": 0.75
+              },
+              "telemetry": {
+                "requestId": "gen-stub-b319a48f-c25c-4530-b441-fe81d74dead4",
+                "provider": "Stub",
+                "privacyMode": "zdr",
+                "requestedModel": "google/gemini-3.1-pro-preview",
+                "usedModel": "google/gemini-3.1-pro-preview",
+                "latencyMs": 2,
+                "promptTokens": 1114,
+                "completionTokens": 112,
+                "totalTokens": 1226,
+                "reasoningTokens": 0,
+                "cachedTokens": 0,
+                "costUsd": 0.001562,
+                "finishReason": "stop"
+              }
+            },
+            {
+              "role": {
+                "id": "chief_security",
+                "name": "Chief Security and Risk",
+                "requestedModel": "z-ai/glm-5.2",
+                "usedModel": "z-ai/glm-5.2"
+              },
+              "decision": {
+                "stance": "partially_revise",
+                "answer": "Безопасность и риски: согласен на короткий пилот с жёстким сроком.",
+                "responsesToOthers": [
+                  "Опасение о задержке справедливо; жёсткий срок его снимает."
+                ],
+                "resolvedPoints": [
+                  "Сроки: пилот на неделю с жёсткой остановкой."
+                ],
+                "remainingDisagreements": [
+                  "Размер бюджета пока не решён."
+                ],
+                "proposedResolution": "Провести недельный пилот, затем решать по измеренным данным.",
+                "confidence": 0.75
+              },
+              "telemetry": {
+                "requestId": "gen-stub-75881988-553d-45be-8817-29ec1033dfeb",
+                "provider": "Stub",
+                "privacyMode": "zdr",
+                "requestedModel": "z-ai/glm-5.2",
+                "usedModel": "z-ai/glm-5.2",
+                "latencyMs": 3,
+                "promptTokens": 1104,
+                "completionTokens": 111,
+                "totalTokens": 1215,
+                "reasoningTokens": 0,
+                "cachedTokens": 0,
+                "costUsd": 0.001548,
+                "finishReason": "stop"
+              }
+            }
+          ],
+          "totals": {
+            "rolesRequested": 5,
+            "rolesCompleted": 5,
+            "promptTokens": 5556,
+            "completionTokens": 551,
+            "totalTokens": 6107,
+            "reasoningTokens": 0,
+            "cachedTokens": 0,
+            "costUsd": 0.00776
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/council/finalize",
+      "status": 200,
+      "body": {
+        "status": "decision_completed",
+        "councilId": "council-40fcd0df9fb915150bbc4b8bcf5b49b3",
+        "duplicateHit": false,
+        "incrementalCostUsd": 0.024603000000000003,
+        "decisionCard": {
+          "recommendation": {
+            "summary": "Провести недельный пилот CRM на части заказов с заранее заданными мерами успеха, затем решать о полном переходе.",
+            "rationale": [
+              "Все эксперты согласились, что первый шаг должен быть обратимым.",
+              "Второй раунд снял спор о сроках жёстким сроком пилота."
+            ]
+          },
+          "alternatives": [
+            {
+              "option": "Решить сразу",
+              "rejectedBecause": "Недостаточно данных."
+            }
+          ],
+          "assumptions": [
+            "Команда успеет провести пилот за неделю."
+          ],
+          "evidence": [
+            {
+              "claim": "Пилот даёт измеримые данные",
+              "basis": "Позиции экспертов в первом и втором раундах",
+              "status": "assumption"
+            }
+          ],
+          "remainingDissent": [
+            {
+              "topic": "Бюджет",
+              "positions": [
+                "Тратить минимум.",
+                "Сразу заложить бюджет на полный переход."
+              ],
+              "impact": "Влияет на то, как быстро полный переход последует за пилотом."
+            }
+          ],
+          "risks": [
+            {
+              "risk": "Итоги пилота окажутся неоднозначными",
+              "severity": "medium",
+              "mitigation": "Задать меры успеха заранее."
+            }
+          ],
+          "nextActions": [
+            "Записать меры успеха.",
+            "Запустить пилот.",
+            "Разобрать итоги через неделю."
+          ],
+          "confidenceRationale": "Широкое согласие, вопрос бюджета открыт.",
+          "humanReviewRequired": true,
+          "humanReviewReason": "Решение о бюджете должен принять человек.",
+          "decisionId": "e0c02963-1100-482f-a3ff-fd56a67955e7",
+          "protocolVersion": "1.0-alpha",
+          "councilType": "architecture",
+          "agreement": {
+            "value": 0.7,
+            "agreedPoints": 1,
+            "disagreements": 1
+          },
+          "confidence": {
+            "value": 0.6699999999999999,
+            "level": "Medium",
+            "calibrationStatus": "provisional",
+            "rationale": "Широкое согласие, вопрос бюджета открыт."
+          },
+          "humanReview": {
+            "required": true,
+            "reason": "Решение о бюджете должен принять человек."
+          },
+          "roundTwoSkipped": false,
+          "execution": {
+            "roundsUsed": 2,
+            "providerCostUsd": 0.024603000000000003,
+            "totalTokens": 16854,
+            "durationMs": 138,
+            "status": "completed"
+          },
+          "telemetry": {
+            "requestedModel": "openai/gpt-5.6-sol-pro",
+            "usedModel": "openai/gpt-5.6-sol-pro",
+            "provider": "Stub",
+            "latencyMs": 5,
+            "costUsd": 0.00354
+          }
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/cases/dba6ee1c-521b-4e60-b5fc-97fb6bb597d8/runs",
+      "status": 201,
+      "body": {
+        "run": {
+          "id": "136e5303-0423-4559-b3ba-72372fec9da4",
+          "briefVersionId": "91ff96d7-f437-4f67-bce3-dc9a7668c72f",
+          "status": "decision_ready",
+          "coreModelsCompleted": 5,
+          "coreModelsRequired": 5,
+          "additionalModels": [],
+          "providerCostUsd": 0.024603000000000003,
+          "totalTokens": 16854,
+          "decisionSummary": "Провести недельный пилот CRM на части заказов с заранее заданными мерами успеха, затем решать о полном переходе.",
+          "confidence": 0.6699999999999999,
+          "humanReviewRequired": true,
+          "humanReviewReason": "Решение о бюджете должен принять человек.",
+          "createdAt": "2026-12-09T09:43:51.654Z",
+          "updatedAt": "2026-12-09T09:43:51.654Z",
+          "metrics": {
+            "version": 1,
+            "steps": {
+              "brief": {
+                "durationMs": 67,
+                "startedAt": null,
+                "completedAt": null,
+                "costUsd": 0.005122,
+                "costSource": "openrouter",
+                "calls": 5,
+                "callsWithCost": 5
+              },
+              "roundOne": {
+                "durationMs": 47,
+                "startedAt": "2026-12-09T09:43:51.452Z",
+                "completedAt": "2026-12-09T09:43:51.499Z",
+                "costUsd": 0.010273000000000001,
+                "costSource": "openrouter",
+                "calls": 5,
+                "callsWithCost": 5
+              },
+              "comparison": {
+                "durationMs": 18,
+                "startedAt": null,
+                "completedAt": null,
+                "costUsd": 0.00303,
+                "costSource": "openrouter",
+                "calls": 1,
+                "callsWithCost": 1
+              },
+              "roundTwo": {
+                "durationMs": 68,
+                "startedAt": "2026-12-09T09:43:51.543Z",
+                "completedAt": "2026-12-09T09:43:51.611Z",
+                "costUsd": 0.00776,
+                "costSource": "openrouter",
+                "calls": 5,
+                "callsWithCost": 5
+              },
+              "final": {
+                "durationMs": 5,
+                "startedAt": null,
+                "completedAt": null,
+                "costUsd": 0.00354,
+                "costSource": "openrouter",
+                "calls": 1,
+                "callsWithCost": 1
+              }
+            },
+            "totalDurationMs": 205,
+            "totalCostUsd": 0.029725,
+            "costSource": "openrouter",
+            "calls": 17,
+            "callsWithCost": 17,
+            "recordedAt": "2026-12-09T09:43:51.655Z"
+          }
+        },
+        "case": {
+          "id": "dba6ee1c-521b-4e60-b5fc-97fb6bb597d8",
+          "title": "Переходить ли на CRM в этом квартале или подождать до следующего",
+          "summary": "Небольшая команда из 8 человек ведёт заказы в общих таблицах. Переходить на CRM уже в этом квартале или подождать до следующего? Бюджет ограничен, отдельного администратора нет.",
+          "starred": false,
+          "status": "needs_human_review",
+          "tags": [
+            "architecture",
+            "business"
+          ],
+          "createdAt": "2026-12-09T09:43:51.438Z",
+          "updatedAt": "2026-12-09T09:43:51.654Z",
+          "archivedAt": null,
+          "briefVersions": [
+            {
+              "id": "91ff96d7-f437-4f67-bce3-dc9a7668c72f",
+              "version": 1,
+              "sourceText": "Небольшая команда из 8 человек ведёт заказы в общих таблицах. Переходить на CRM уже в этом квартале или подождать до следующего? Бюджет ограничен, отдельного администратора нет.",
+              "preparedBrief": "ИСХОДНЫЙ ЗАПРОС ПОЛЬЗОВАТЕЛЯ\n\nНебольшая команда из 8 человек ведёт заказы в общих таблицах. Переходить на CRM уже в этом квартале или подождать до следующего? Бюджет ограничен, отдельного администратора нет.\n\nПОДГОТОВЛЕННЫЙ COUNCIL BRIEF\n\nРешение, которое требуется принять: Переходить ли на CRM в этом квартале или подождать до следующего\n\nКонтекст:\n- Команда из 8 человек ведёт заказы в общих таблицах; отдельного администратора нет.\n\nЦели:\n- Принять понятное и обратимое решение.\n\nОграничения:\n- Ограниченный бюджет и небольшая команда.\n\nКритерии успеха:\n- Решение принято, первый шаг сделан в течение двух недель.\n\nПодтверждённые факты:\n- Ситуация описана своими словами, без цифр по заказам.\n\nПредположения:\n- Таблицы продолжают работать, пока готовится переход.\n\nНеизвестные факторы:\n- Точная стоимость CRM для команды из 8 человек.\n\nОбласти анализа:\n- architecture\n- business\n\nУровень риска: medium\n\nТРЕБОВАНИЯ К АНАЛИЗУ\n- Не смешивать подтверждённые факты и предположения.\n- Явно указывать, где требуется дополнительная проверка.\n- Учитывать бюджет, ограничения, риски и критерии успеха.\n- Дать практическую рекомендацию и следующие действия.",
+              "domains": [
+                "architecture",
+                "business"
+              ],
+              "riskLevel": "medium",
+              "createdAt": "2026-12-09T09:43:51.438Z"
+            }
+          ],
+          "runs": [
+            {
+              "id": "136e5303-0423-4559-b3ba-72372fec9da4",
+              "briefVersionId": "91ff96d7-f437-4f67-bce3-dc9a7668c72f",
+              "status": "decision_ready",
+              "coreModelsCompleted": 5,
+              "coreModelsRequired": 5,
+              "additionalModels": [],
+              "providerCostUsd": 0.024603000000000003,
+              "totalTokens": 16854,
+              "decisionSummary": "Провести недельный пилот CRM на части заказов с заранее заданными мерами успеха, затем решать о полном переходе.",
+              "confidence": 0.6699999999999999,
+              "humanReviewRequired": true,
+              "humanReviewReason": "Решение о бюджете должен принять человек.",
+              "createdAt": "2026-12-09T09:43:51.654Z",
+              "updatedAt": "2026-12-09T09:43:51.654Z",
+              "metrics": {
+                "version": 1,
+                "steps": {
+                  "brief": {
+                    "durationMs": 67,
+                    "startedAt": null,
+                    "completedAt": null,
+                    "costUsd": 0.005122,
+                    "costSource": "openrouter",
+                    "calls": 5,
+                    "callsWithCost": 5
+                  },
+                  "roundOne": {
+                    "durationMs": 47,
+                    "startedAt": "2026-12-09T09:43:51.452Z",
+                    "completedAt": "2026-12-09T09:43:51.499Z",
+                    "costUsd": 0.010273000000000001,
+                    "costSource": "openrouter",
+                    "calls": 5,
+                    "callsWithCost": 5
+                  },
+                  "comparison": {
+                    "durationMs": 18,
+                    "startedAt": null,
+                    "completedAt": null,
+                    "costUsd": 0.00303,
+                    "costSource": "openrouter",
+                    "calls": 1,
+                    "callsWithCost": 1
+                  },
+                  "roundTwo": {
+                    "durationMs": 68,
+                    "startedAt": "2026-12-09T09:43:51.543Z",
+                    "completedAt": "2026-12-09T09:43:51.611Z",
+                    "costUsd": 0.00776,
+                    "costSource": "openrouter",
+                    "calls": 5,
+                    "callsWithCost": 5
+                  },
+                  "final": {
+                    "durationMs": 5,
+                    "startedAt": null,
+                    "completedAt": null,
+                    "costUsd": 0.00354,
+                    "costSource": "openrouter",
+                    "calls": 1,
+                    "callsWithCost": 1
+                  }
+                },
+                "totalDurationMs": 205,
+                "totalCostUsd": 0.029725,
+                "costSource": "openrouter",
+                "calls": 17,
+                "callsWithCost": 17,
+                "recordedAt": "2026-12-09T09:43:51.655Z"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

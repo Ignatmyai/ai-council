@@ -1,29 +1,17 @@
 {
   "name": "my-ai-council",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "private": true,
-  "description": "Five AI experts with fixed roles debate your hard decision and return one Decision Card — with a hard budget cap, quorum rules and a visible map of agreement and dissent.",
   "license": "MIT",
+  "packageManager": "npm@11.17.0",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "typecheck": "tsc --noEmit",
-    "bench": "node scripts/bench.mjs",
-    "build:pages": "node scripts/build-pages.mjs"
-  },
-  "dependencies": {
-    "next": "16.2.12",
-    "react": "19.2.4",
-    "react-dom": "19.2.4"
-  },
-  "devDependencies": {
-    "@types/node": "^22",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "typescript": "^5"
-  },
-  "engines": {
-    "node": ">=20"
+    "setup": "npm --prefix apps/web install",
+    "dev": "npm --prefix apps/web run dev",
+    "build": "npm --prefix apps/web run build",
+    "lint": "npm --prefix apps/web run lint",
+    "test": "npm --prefix apps/web run test",
+    "e2e": "npm --prefix apps/web run e2e",
+    "stub": "npm --prefix apps/web run stub",
+    "format": "echo \"Format\""
   }
 }

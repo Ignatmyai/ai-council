@@ -1,3 +1,5 @@
+# pages-demo: static demo of apps/web on GitHub Pages (recorded example, no server, no key).
+# Same triggers and permissions as the old public repo; the build is apps/web `npm run build:pages`.
 name: Deploy demo to GitHub Pages
 
 on:
@@ -17,21 +19,24 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/web
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: apps/web/package-lock.json
       - run: npm ci
-      - run: npm run typecheck
       - run: npm run build:pages
         env:
           COUNCIL_BASE_PATH: /${{ github.event.repository.name }}
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: out
+          path: apps/web/out
   deploy:
     needs: build
     runs-on: ubuntu-latest
